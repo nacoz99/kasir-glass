@@ -1,0 +1,14 @@
+LANGKAH 1 - Hosting gratis (Netlify)
+1. Buka app.netlify.com/drop lalu login.
+2. Ekstrak ZIP ini, seret FOLDER hasil ekstrak (berisi index.html) ke halaman tersebut.
+3. Catat alamat HTTPS yang diberikan, misalnya https://nama-kamu.netlify.app
+
+LANGKAH 2 - Buat APK (PWABuilder)
+1. Buka pwabuilder.com, tempel alamat Netlify tadi, klik Start.
+2. Klik Package for stores, pilih Android, lalu Generate.
+3. Unduh ZIP hasilnya, ambil file .apk (pilih yang bertanda signed).
+
+LANGKAH 3 - Bagikan
+Unggah .apk ke MediaFire. Pengguna Android mengunduh lalu mengizinkan "instal dari sumber tidak dikenal".
+
+Login awal: admin PIN 1234, kasir PIN 0000 (ganti di menu Atur).
